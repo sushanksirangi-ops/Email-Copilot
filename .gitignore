@@ -1,0 +1,19 @@
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.token
+*.json
+
+# Local credentials and generated auth data
+credentials.json
+token.json
+
+# OS and editor junk
+.DS_Store
+.vscode/
